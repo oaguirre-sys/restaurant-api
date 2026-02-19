@@ -53,7 +53,7 @@ const menuItems = [
     id: 6,
     name: "Fish and Chips",
     description: "Beer-battered cod with seasoned fries and coleslaw",
-    price: 14.99,
+    price: 24.99,
     category: "entree",
     ingredients: ["cod", "beer batter", "potatoes", "coleslaw", "tartar sauce"],
     available: false
