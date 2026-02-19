@@ -61,3 +61,5 @@ const menuItems = [
 ];
 
 // Define routes and implement middleware here
+
+console.log("This will be my Restaurant API")
